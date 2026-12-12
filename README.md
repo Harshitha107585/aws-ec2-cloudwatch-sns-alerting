@@ -31,16 +31,16 @@ EC2 Instance → CloudWatch Metrics → CloudWatch Alarm → Amazon SNS → Emai
 ## 📸 Project Screenshots
 
 ### 1. EC2 Instance Running
-![EC2 Instance](screenshots/01-ec2-instance.png)
+![EC2 Instance](01-ec2-instance.png)
 
 ### 2. CloudWatch CPU Utilization
-![CPU Utilization](screenshots/02-cpu-utilization.png)
+![CPU Utilization](02-cpu-utilization.png)
 
 ### 3. CPU Stress Test
-![CPU Stress Test](screenshots/03-stress-test.png)
+![CPU Stress Test](03-stress-test.png)
 
 ### 4. SNS Email Notification
-![SNS Email Alert](screenshots/04-sns-email-alert.png)
+![SNS Email Alert](04-sns-email-alert.png)
 
 ## 🎯 Learning Outcomes
 
